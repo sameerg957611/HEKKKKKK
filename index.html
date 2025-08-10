@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Notepad</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="login-screen" class="screen">
+    <h1>Login</h1>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button id="login-btn">Login</button>
+    <p id="login-msg"></p>
+  </div>
+
+  <div id="notepad-screen" class="screen hidden">
+    <header>
+      <h1>Advanced Notepad</h1>
+      <button id="logout-btn">Logout</button>
+    </header>
+
+    <section class="controls">
+      <input type="text" id="search" placeholder="Search notes..." />
+      <button id="new-note-btn">+ New Note</button>
+    </section>
+
+    <section id="note-editor" class="hidden">
+      <input type="text" id="note-title" placeholder="Note Title" />
+      <textarea id="note-content" placeholder="Write your note here..."></textarea>
+      <button id="save-note-btn">Save Note</button>
+    </section>
+
+    <section id="notes-list"></section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
